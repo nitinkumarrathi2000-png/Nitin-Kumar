@@ -42,7 +42,7 @@ header {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 18px;
     transition: .3s;
 }
 
@@ -85,6 +85,7 @@ section {
 }
 
 .profile-image img {
+    display: block;
     width: 300px;
     height: 350px;
     object-fit: cover;
@@ -196,6 +197,7 @@ footer {
 }
 
 @media(max-width: 850px) {
+
     header {
         flex-direction: column;
         gap: 15px;
@@ -247,10 +249,11 @@ footer {
     </nav>
 </header>
 
-<!-- HOME -->
+<!-- HOME SECTION -->
 <section class="home" id="home">
 
     <div class="home-content">
+
         <h1>Hi, I'm Nitin Kumar</h1>
 
         <h2>Web Development Student</h2>
@@ -263,10 +266,16 @@ footer {
         </p>
 
         <a href="#about" class="btn">Explore More</a>
+
     </div>
 
+    <!-- PROFILE PHOTO -->
     <div class="profile-image">
-        <img src="profile.webp" alt="Nitin Kumar">
+
+        <img src="./profile.webp"
+             alt="Nitin Kumar Profile Photo"
+             onerror="this.alt='Photo not found: check profile.webp in repository';">
+
     </div>
 
 </section>
