@@ -1,191 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nitin Kumar | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<title>Nitin Kumar | Personal Portfolio</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #081b29;
-            color: white;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 20px 8%;
-            background: #05131e;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 100;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #081b29;
+    color: white;
+}
 
-        .logo {
-            color: #00abf0;
-            font-size: 25px;
-            font-weight: bold;
-            text-decoration: none;
-        }
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background: #05131e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 16px;
-        }
+.logo {
+    font-size: 25px;
+    color: #00abf0;
+    font-weight: bold;
+    text-decoration: none;
+}
 
-        nav a:hover {
-            color: #00abf0;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
 
-        section {
-            min-height: 100vh;
-            padding: 120px 8% 60px;
-        }
+nav a:hover {
+    color: #00abf0;
+}
 
-        .home {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 40px;
-        }
+section {
+    min-height: 100vh;
+    padding: 120px 8% 60px;
+}
 
-        .home-content {
-            max-width: 600px;
-        }
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
 
-        .home-content h1 {
-            font-size: 50px;
-            margin-bottom: 15px;
-        }
+.home-content {
+    max-width: 600px;
+}
 
-        .home-content h2 {
-            color: #00abf0;
-            font-size: 30px;
-            margin-bottom: 20px;
-        }
+.home-content h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
 
-        .home-content p {
-            font-size: 17px;
-            line-height: 1.7;
-            color: #ddd;
-        }
+.home-content h2 {
+    font-size: 30px;
+    color: #00abf0;
+    margin-bottom: 20px;
+}
 
-        .profile-image {
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-            border: 5px solid #00abf0;
-            object-fit: cover;
-            box-shadow: 0 0 25px #00abf0;
-        }
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #ddd;
+}
 
-        .btn {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 28px;
-            background: #00abf0;
-            color: #081b29;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-        }
+.profile-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00abf0;
+    box-shadow: 0 0 25px #00abf0;
+}
 
-        .heading {
-            text-align: center;
-            font-size: 40px;
-            margin-bottom: 40px;
-        }
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #00abf0;
+    color: #081b29;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        .heading span {
-            color: #00abf0;
-        }
+.heading {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 45px;
+}
 
-        .about p {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-            line-height: 1.8;
-            color: #ddd;
-            font-size: 18px;
-        }
+.heading span {
+    color: #00abf0;
+}
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-        }
+.about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.8;
+    color: #ddd;
+    font-size: 18px;
+}
 
-        .card {
-            background: #112e42;
-            padding: 30px;
-            border-radius: 15px;
-            text-align: center;
-            border: 1px solid #00abf0;
-        }
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
 
-        .card h3 {
-            color: #00abf0;
-            margin-bottom: 15px;
-        }
+.card {
+    background: #112e42;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #00abf0;
+    transition: .3s;
+}
 
-        .card p {
-            line-height: 1.6;
-            color: #ddd;
-        }
+.card:hover {
+    transform: translateY(-8px);
+}
 
-        .contact {
-            text-align: center;
-        }
+.card h3 {
+    color: #00abf0;
+    margin-bottom: 15px;
+}
 
-        .contact p {
-            margin: 15px;
-            font-size: 18px;
-        }
+.card p {
+    color: #ddd;
+    line-height: 1.6;
+}
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            background: #05131e;
-        }
+.contact {
+    text-align: center;
+}
 
-        @media(max-width: 768px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
+.contact p {
+    margin: 18px;
+    font-size: 18px;
+}
 
-            nav a {
-                margin: 5px;
-                font-size: 13px;
-            }
+footer {
+    background: #05131e;
+    padding: 25px;
+    text-align: center;
+    color: #ddd;
+}
 
-            .home {
-                flex-direction: column-reverse;
-                text-align: center;
-            }
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
 
-            .home-content h1 {
-                font-size: 35px;
-            }
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
 
-            .profile-image {
-                width: 220px;
-                height: 220px;
-            }
-        }
-    </style>
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -202,66 +210,82 @@
     </nav>
 </header>
 
+<!-- HOME SECTION -->
 <section class="home" id="home">
 
     <div class="home-content">
         <h1>Hi, I'm Nitin Kumar</h1>
+
         <h2>Web Developer</h2>
 
         <p>
             Welcome to my personal portfolio website.
-            I am learning web development and building
-            creative websites using HTML, CSS and JavaScript.
+            I am passionate about technology and web development.
+            I enjoy learning HTML, CSS and JavaScript
+            and creating modern websites.
         </p>
 
         <a href="#about" class="btn">About Me</a>
     </div>
 
-    <img src="./profile.webp"
-         alt="Nitin Kumar"
-         class="profile-image">
+    <img
+        src="./WhatsApp%20Image%202026-08-09%20at%207.15.09%20PM.jpeg"
+        alt="Nitin Kumar"
+        class="profile-image"
+    >
 
 </section>
 
+<!-- ABOUT SECTION -->
 <section class="about" id="about">
+
     <h2 class="heading">About <span>Me</span></h2>
 
     <p>
         My name is Nitin Kumar. I am interested in
         technology and web development. I enjoy learning
-        new skills and creating modern websites.
+        new skills and creating creative websites.
         My goal is to become a professional web developer.
     </p>
+
 </section>
 
+<!-- SKILLS SECTION -->
 <section id="skills">
+
     <h2 class="heading">My <span>Skills</span></h2>
 
     <div class="cards">
+
         <div class="card">
             <h3>HTML</h3>
-            <p>Learning to create website structure.</p>
+            <p>Creating website structures using HTML.</p>
         </div>
 
         <div class="card">
             <h3>CSS</h3>
-            <p>Learning website styling and layouts.</p>
+            <p>Designing beautiful and responsive websites.</p>
         </div>
 
         <div class="card">
             <h3>JavaScript</h3>
             <p>Learning interactive website development.</p>
         </div>
+
     </div>
+
 </section>
 
+<!-- PROJECTS SECTION -->
 <section id="projects">
+
     <h2 class="heading">My <span>Projects</span></h2>
 
     <div class="cards">
+
         <div class="card">
             <h3>Personal Portfolio</h3>
-            <p>A personal website created using HTML and CSS.</p>
+            <p>A personal website built with HTML and CSS.</p>
         </div>
 
         <div class="card">
@@ -271,25 +295,33 @@
 
         <div class="card">
             <h3>Website Design</h3>
-            <p>A simple responsive website design.</p>
+            <p>A responsive website design project.</p>
         </div>
+
     </div>
+
 </section>
 
+<!-- CONTACT SECTION -->
 <section class="contact" id="contact">
+
     <h2 class="heading">Contact <span>Me</span></h2>
 
     <p>Name: Nitin Kumar</p>
+
     <p>Email: your-email@example.com</p>
+
     <p>Location: Pakistan</p>
 
     <a href="mailto:your-email@example.com" class="btn">
         Send Email
     </a>
+
 </section>
 
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 Nitin Kumar | Personal Portfolio</p>
+    <p>© 2026 Nitin Kumar | All Rights Reserved</p>
 </footer>
 
 </body>
