@@ -1,236 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitin Kumar | Portfolio</title>
 
-<title>Nitin Kumar | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #081b29;
+            color: white;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #081b29;
-    color: white;
-}
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 8%;
+            background: #05131e;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
 
-header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    padding: 20px 8%;
-    background: #05131d;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 100;
-}
+        .logo {
+            color: #00abf0;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+        }
 
-.logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 18px;
-    transition: .3s;
-}
+        nav a:hover {
+            color: #00abf0;
+        }
 
-nav a:hover {
-    color: #00abf0;
-}
+        section {
+            min-height: 100vh;
+            padding: 120px 8% 60px;
+        }
 
-section {
-    min-height: 100vh;
-    padding: 110px 8% 60px;
-    scroll-margin-top: 60px;
-}
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
 
-.home {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-}
+        .home-content {
+            max-width: 600px;
+        }
 
-.home-content {
-    max-width: 600px;
-}
+        .home-content h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
 
-.home-content h1 {
-    font-size: 50px;
-    margin-bottom: 15px;
-}
+        .home-content h2 {
+            color: #00abf0;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
 
-.home-content h2 {
-    font-size: 28px;
-    color: #00abf0;
-    margin-bottom: 20px;
-}
+        .home-content p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #ddd;
+        }
 
-.home-content p {
-    font-size: 17px;
-    line-height: 1.7;
-    color: #ddd;
-}
+        .profile-image {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 5px solid #00abf0;
+            object-fit: cover;
+            box-shadow: 0 0 25px #00abf0;
+        }
 
-.profile-image img {
-    display: block;
-    width: 300px;
-    height: 350px;
-    object-fit: cover;
-    object-position: center 25%;
-    border-radius: 20px;
-    border: 4px solid #00abf0;
-    box-shadow: 0 0 25px #00abf0;
-}
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #00abf0;
+            color: #081b29;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
 
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 12px 28px;
-    background: #00abf0;
-    color: #081b29;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-}
+        .heading {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+        }
 
-.btn:hover {
-    background: white;
-}
+        .heading span {
+            color: #00abf0;
+        }
 
-.heading {
-    text-align: center;
-    font-size: 40px;
-    margin-bottom: 40px;
-}
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            line-height: 1.8;
+            color: #ddd;
+            font-size: 18px;
+        }
 
-.heading span {
-    color: #00abf0;
-}
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
 
-.about p {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-    font-size: 18px;
-    line-height: 1.8;
-    color: #ddd;
-}
+        .card {
+            background: #112e42;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #00abf0;
+        }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-}
+        .card h3 {
+            color: #00abf0;
+            margin-bottom: 15px;
+        }
 
-.card {
-    background: #112e42;
-    padding: 30px 20px;
-    border-radius: 15px;
-    text-align: center;
-    border: 1px solid #00abf0;
-    transition: .3s;
-}
+        .card p {
+            line-height: 1.6;
+            color: #ddd;
+        }
 
-.card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 15px #00abf0;
-}
+        .contact {
+            text-align: center;
+        }
 
-.card h3 {
-    color: #00abf0;
-    margin-bottom: 15px;
-    font-size: 23px;
-}
+        .contact p {
+            margin: 15px;
+            font-size: 18px;
+        }
 
-.card p {
-    color: #ddd;
-    line-height: 1.6;
-}
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #05131e;
+        }
 
-.education-box {
-    max-width: 700px;
-    margin: auto;
-    background: #112e42;
-    border-left: 4px solid #00abf0;
-    padding: 30px;
-    border-radius: 10px;
-}
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
 
-.education-box h3 {
-    color: #00abf0;
-    margin-bottom: 15px;
-}
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
 
-.education-box p {
-    color: #ddd;
-    margin: 10px 0;
-}
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
 
-.contact {
-    text-align: center;
-}
+            .home-content h1 {
+                font-size: 35px;
+            }
 
-.contact p {
-    margin: 12px;
-    color: #ddd;
-    font-size: 18px;
-}
-
-footer {
-    background: #05131d;
-    padding: 20px;
-    text-align: center;
-    color: #ddd;
-}
-
-@media(max-width: 850px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        margin: 0;
-        font-size: 13px;
-    }
-
-    .home {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 160px;
-    }
-
-    .home-content h1 {
-        font-size: 35px;
-    }
-
-    .profile-image img {
-        width: 230px;
-        height: 270px;
-    }
-}
-</style>
+            .profile-image {
+                width: 220px;
+                height: 220px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -242,126 +197,71 @@ footer {
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#services">Services</a>
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
-<!-- HOME SECTION -->
 <section class="home" id="home">
 
     <div class="home-content">
-
         <h1>Hi, I'm Nitin Kumar</h1>
-
-        <h2>Web Development Student</h2>
+        <h2>Web Developer</h2>
 
         <p>
             Welcome to my personal portfolio website.
-            I am learning web development and interested
-            in creating modern, creative and user-friendly
-            websites using HTML, CSS and JavaScript.
+            I am learning web development and building
+            creative websites using HTML, CSS and JavaScript.
         </p>
 
-        <a href="#about" class="btn">Explore More</a>
-
+        <a href="#about" class="btn">About Me</a>
     </div>
 
-    <!-- PROFILE PHOTO -->
-    <div class="profile-image">
-
-        <img src="./profile.webp"
-             alt="Nitin Kumar Profile Photo"
-             onerror="this.alt='Photo not found: check profile.webp in repository';">
-
-    </div>
+    <img src="./profile.webp"
+         alt="Nitin Kumar"
+         class="profile-image">
 
 </section>
 
-<!-- ABOUT -->
 <section class="about" id="about">
-
     <h2 class="heading">About <span>Me</span></h2>
 
     <p>
-        My name is Nitin Kumar. I am a student interested
-        in technology and web development. I enjoy learning
-        new skills, solving problems and creating websites.
-        My goal is to improve my technical knowledge and
-        build useful digital projects.
+        My name is Nitin Kumar. I am interested in
+        technology and web development. I enjoy learning
+        new skills and creating modern websites.
+        My goal is to become a professional web developer.
     </p>
-
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
-
     <h2 class="heading">My <span>Skills</span></h2>
 
-    <div class="grid">
-
+    <div class="cards">
         <div class="card">
             <h3>HTML</h3>
-            <p>Creating website structures.</p>
+            <p>Learning to create website structure.</p>
         </div>
 
         <div class="card">
             <h3>CSS</h3>
-            <p>Styling websites and layouts.</p>
+            <p>Learning website styling and layouts.</p>
         </div>
 
         <div class="card">
             <h3>JavaScript</h3>
-            <p>Learning interactive websites.</p>
+            <p>Learning interactive website development.</p>
         </div>
-
-        <div class="card">
-            <h3>MS Office</h3>
-            <p>Basic Word, Excel and PowerPoint.</p>
-        </div>
-
     </div>
-
 </section>
 
-<!-- SERVICES -->
-<section id="services">
-
-    <h2 class="heading">My <span>Services</span></h2>
-
-    <div class="grid">
-
-        <div class="card">
-            <h3>Web Design</h3>
-            <p>Creating attractive website layouts.</p>
-        </div>
-
-        <div class="card">
-            <h3>Frontend Development</h3>
-            <p>Building interfaces with HTML and CSS.</p>
-        </div>
-
-        <div class="card">
-            <h3>Portfolio Design</h3>
-            <p>Creating personal portfolio websites.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- PROJECTS -->
 <section id="projects">
-
     <h2 class="heading">My <span>Projects</span></h2>
 
-    <div class="grid">
-
+    <div class="cards">
         <div class="card">
             <h3>Personal Portfolio</h3>
-            <p>A personal website made with HTML and CSS.</p>
+            <p>A personal website created using HTML and CSS.</p>
         </div>
 
         <div class="card">
@@ -371,45 +271,25 @@ footer {
 
         <div class="card">
             <h3>Website Design</h3>
-            <p>A practice website layout project.</p>
+            <p>A simple responsive website design.</p>
         </div>
-
     </div>
-
 </section>
 
-<!-- EDUCATION -->
-<section id="education">
-
-    <h2 class="heading">My <span>Education</span></h2>
-
-    <div class="education-box">
-
-        <h3>Education Details</h3>
-
-        <p>Qualification: Add your qualification here.</p>
-
-        <p>Institute: Add your institute name here.</p>
-
-        <p>Field: Add your field of study here.</p>
-
-    </div>
-
-</section>
-
-<!-- CONTACT -->
 <section class="contact" id="contact">
-
     <h2 class="heading">Contact <span>Me</span></h2>
 
-    <p>Email: Add your email address here</p>
-
+    <p>Name: Nitin Kumar</p>
+    <p>Email: your-email@example.com</p>
     <p>Location: Pakistan</p>
 
+    <a href="mailto:your-email@example.com" class="btn">
+        Send Email
+    </a>
 </section>
 
 <footer>
-    <p>Copyright © 2026 Nitin Kumar | Personal Portfolio</p>
+    <p>© 2026 Nitin Kumar | Personal Portfolio</p>
 </footer>
 
 </body>
