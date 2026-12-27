@@ -55,13 +55,13 @@ nav a:hover {
     color: #00abf0;
 }
 
-/* SECTIONS */
+/* GENERAL SECTIONS */
 section {
     min-height: 100vh;
     padding: 120px 8% 60px;
 }
 
-/* HOME */
+/* HOME SECTION */
 .home {
     display: flex;
     align-items: center;
@@ -129,7 +129,7 @@ section {
     color: #00abf0;
 }
 
-/* ABOUT */
+/* ABOUT SECTION */
 .about p {
     max-width: 850px;
     margin: auto;
@@ -139,7 +139,7 @@ section {
     font-size: 18px;
 }
 
-/* CARDS */
+/* SKILLS AND PROJECTS */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -170,17 +170,22 @@ section {
     line-height: 1.6;
 }
 
-/* CONTACT RIGHT SIDE */
+/* LAST CONTACT SECTION - RIGHT SIDE */
+#contact {
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 120px 8% 60px;
+}
+
 .contact {
     width: 350px;
-    margin-left: auto;
-    margin-right: 0;
-    text-align: left;
+    padding: 30px;
     background: #112e42;
     border: 1px solid #00abf0;
     border-radius: 15px;
-    padding: 30px;
-    min-height: auto;
+    text-align: left;
     box-shadow: 0 0 20px rgba(0,171,240,.15);
 }
 
@@ -205,7 +210,7 @@ footer {
     color: #ddd;
 }
 
-/* RESPONSIVE DESIGN */
+/* MOBILE RESPONSIVE */
 @media(max-width: 768px) {
 
     header {
@@ -238,10 +243,13 @@ footer {
         height: 220px;
     }
 
+    #contact {
+        justify-content: center;
+    }
+
     .contact {
         width: 100%;
-        margin: auto;
-        text-align: center;
+        max-width: 350px;
     }
 
     .contact .heading {
@@ -269,128 +277,4 @@ footer {
 
 </header>
 
-<!-- HOME SECTION -->
-<section class="home" id="home">
-
-    <div class="home-content">
-
-        <h1>Hi, I'm Nitin Kumar</h1>
-
-        <h2>Web Developer</h2>
-
-        <p>
-            Welcome to my personal portfolio website.
-            I am passionate about technology and web development.
-            I enjoy learning HTML, CSS and JavaScript
-            and creating modern websites.
-        </p>
-
-        <a href="#about" class="btn">About Me</a>
-
-    </div>
-
-    <img
-        src="./WhatsApp%20Image%202026-08-09%20at%207.15.09%20PM.jpeg"
-        alt="Nitin Kumar"
-        class="profile-image"
-    >
-
-</section>
-
-<!-- ABOUT SECTION -->
-<section class="about" id="about">
-
-    <h2 class="heading">About <span>Me</span></h2>
-
-    <p>
-        My name is Nitin Kumar. I am interested in
-        technology and web development. I enjoy learning
-        new skills and creating creative websites.
-        My goal is to become a professional web developer.
-    </p>
-
-</section>
-
-<!-- SKILLS SECTION -->
-<section id="skills">
-
-    <h2 class="heading">My <span>Skills</span></h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>HTML</h3>
-            <p>Creating website structures using HTML.</p>
-        </div>
-
-        <div class="card">
-            <h3>CSS</h3>
-            <p>Designing beautiful and responsive websites.</p>
-        </div>
-
-        <div class="card">
-            <h3>JavaScript</h3>
-            <p>Learning interactive website development.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- PROJECTS SECTION -->
-<section id="projects">
-
-    <h2 class="heading">My <span>Projects</span></h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>Personal Portfolio</h3>
-            <p>A personal website built with HTML and CSS.</p>
-        </div>
-
-        <div class="card">
-            <h3>Calculator</h3>
-            <p>A beginner calculator project.</p>
-        </div>
-
-        <div class="card">
-            <h3>Website Design</h3>
-            <p>A responsive website design project.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- CONTACT SECTION - RIGHT SIDE -->
-<section id="contact">
-
-    <div class="contact">
-
-        <h2 class="heading">Contact <span>Me</span></h2>
-
-        <p><strong>Name:</strong> Nitin Kumar</p>
-
-        <p><strong>Email:</strong> your-email@example.com</p>
-
-        <p><strong>Location:</strong> Pakistan</p>
-
-        <a href="mailto:your-email@example.com" class="btn">
-            Send Email
-        </a>
-
-    </div>
-
-</section>
-
-<!-- FOOTER -->
-<footer>
-
-    <p>© 2026 Nitin Kumar | All Rights Reserved</p>
-
-</footer>
-
-</body>
-</html>
-```
+<!-- HOME
