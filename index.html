@@ -9,7 +9,7 @@
 
 <style>
 
-/* BASIC CSS */
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -34,7 +34,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    z-index: 100;
+    z-index: 1000;
 }
 
 .logo {
@@ -61,7 +61,7 @@ section {
     padding: 120px 8% 60px;
 }
 
-/* HOME SECTION */
+/* HOME */
 .home {
     display: flex;
     align-items: center;
@@ -129,7 +129,7 @@ section {
     color: #00abf0;
 }
 
-/* ABOUT SECTION */
+/* ABOUT */
 .about p {
     max-width: 850px;
     margin: auto;
@@ -139,18 +139,10 @@ section {
     font-size: 18px;
 }
 
-/* PROJECTS AND CONTACT LAYOUT */
-.projects-layout {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 25px;
-    align-items: start;
-}
-
-/* PROJECT CARDS */
+/* SKILLS */
 .cards {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
@@ -178,7 +170,21 @@ section {
     line-height: 1.6;
 }
 
-/* CONTACT RIGHT SIDE */
+/* PROJECTS + CONTACT */
+.projects-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.project-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CONTACT CARD */
 .contact {
     background: #112e42;
     padding: 30px;
@@ -211,7 +217,15 @@ footer {
     color: #ddd;
 }
 
-/* RESPONSIVE DESIGN */
+/* RESPONSIVE */
+@media(max-width: 900px) {
+
+    .projects-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
 @media(max-width: 768px) {
 
     header {
@@ -244,11 +258,8 @@ footer {
         height: 220px;
     }
 
-    .projects-layout {
-        grid-template-columns: 1fr;
-    }
-
-    .cards {
+    .cards,
+    .project-cards {
         grid-template-columns: 1fr;
     }
 
@@ -344,7 +355,7 @@ footer {
 
 </section>
 
-<!-- PROJECTS AND CONTACT SECTION -->
+<!-- PROJECTS SECTION -->
 <section id="projects">
 
     <h2 class="heading">My <span>Projects</span></h2>
@@ -352,7 +363,7 @@ footer {
     <div class="projects-layout">
 
         <!-- LEFT SIDE PROJECTS -->
-        <div class="cards">
+        <div class="project-cards">
 
             <div class="card">
                 <h3>Personal Portfolio</h3>
