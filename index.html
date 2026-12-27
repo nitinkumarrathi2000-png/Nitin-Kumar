@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,8 @@
 <title>Nitin Kumar | Personal Portfolio</title>
 
 <style>
+
+/* BASIC CSS */
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +23,7 @@ body {
     color: white;
 }
 
+/* HEADER */
 header {
     position: fixed;
     top: 0;
@@ -51,11 +55,13 @@ nav a:hover {
     color: #00abf0;
 }
 
+/* SECTIONS */
 section {
     min-height: 100vh;
     padding: 120px 8% 60px;
 }
 
+/* HOME */
 .home {
     display: flex;
     align-items: center;
@@ -84,6 +90,7 @@ section {
     color: #ddd;
 }
 
+/* PROFILE IMAGE */
 .profile-image {
     width: 300px;
     height: 300px;
@@ -93,6 +100,7 @@ section {
     box-shadow: 0 0 25px #00abf0;
 }
 
+/* BUTTON */
 .btn {
     display: inline-block;
     margin-top: 25px;
@@ -102,8 +110,15 @@ section {
     border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
+    transition: .3s;
 }
 
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* HEADINGS */
 .heading {
     text-align: center;
     font-size: 40px;
@@ -114,6 +129,7 @@ section {
     color: #00abf0;
 }
 
+/* ABOUT */
 .about p {
     max-width: 850px;
     margin: auto;
@@ -123,6 +139,7 @@ section {
     font-size: 18px;
 }
 
+/* CARDS */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -140,6 +157,7 @@ section {
 
 .card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 0 20px #00abf0;
 }
 
 .card h3 {
@@ -152,15 +170,34 @@ section {
     line-height: 1.6;
 }
 
+/* CONTACT RIGHT SIDE */
 .contact {
-    text-align: center;
+    width: 350px;
+    margin-left: auto;
+    margin-right: 0;
+    text-align: left;
+    background: #112e42;
+    border: 1px solid #00abf0;
+    border-radius: 15px;
+    padding: 30px;
+    min-height: auto;
+    box-shadow: 0 0 20px rgba(0,171,240,.15);
+}
+
+.contact .heading {
+    text-align: left;
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 .contact p {
-    margin: 18px;
-    font-size: 18px;
+    margin: 20px 0;
+    font-size: 16px;
+    color: #ddd;
+    line-height: 1.6;
 }
 
+/* FOOTER */
 footer {
     background: #05131e;
     padding: 25px;
@@ -168,10 +205,18 @@ footer {
     color: #ddd;
 }
 
+/* RESPONSIVE DESIGN */
 @media(max-width: 768px) {
+
     header {
         flex-direction: column;
         gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     nav a {
@@ -192,13 +237,26 @@ footer {
         width: 220px;
         height: 220px;
     }
+
+    .contact {
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .contact .heading {
+        text-align: center;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
+
     <a href="#home" class="logo">Nitin Kumar</a>
 
     <nav>
@@ -208,12 +266,14 @@ footer {
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </header>
 
 <!-- HOME SECTION -->
 <section class="home" id="home">
 
     <div class="home-content">
+
         <h1>Hi, I'm Nitin Kumar</h1>
 
         <h2>Web Developer</h2>
@@ -226,6 +286,7 @@ footer {
         </p>
 
         <a href="#about" class="btn">About Me</a>
+
     </div>
 
     <img
@@ -302,27 +363,34 @@ footer {
 
 </section>
 
-<!-- CONTACT SECTION -->
-<section class="contact" id="contact">
+<!-- CONTACT SECTION - RIGHT SIDE -->
+<section id="contact">
 
-    <h2 class="heading">Contact <span>Me</span></h2>
+    <div class="contact">
 
-    <p>Name: Nitin Kumar</p>
+        <h2 class="heading">Contact <span>Me</span></h2>
 
-    <p>Email: your-email@example.com</p>
+        <p><strong>Name:</strong> Nitin Kumar</p>
 
-    <p>Location: Pakistan</p>
+        <p><strong>Email:</strong> your-email@example.com</p>
 
-    <a href="mailto:your-email@example.com" class="btn">
-        Send Email
-    </a>
+        <p><strong>Location:</strong> Pakistan</p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Email
+        </a>
+
+    </div>
 
 </section>
 
 <!-- FOOTER -->
 <footer>
+
     <p>© 2026 Nitin Kumar | All Rights Reserved</p>
+
 </footer>
 
 </body>
 </html>
+```
