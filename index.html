@@ -55,7 +55,7 @@ nav a:hover {
     color: #00abf0;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
 section {
     min-height: 100vh;
     padding: 120px 8% 60px;
@@ -139,10 +139,18 @@ section {
     font-size: 18px;
 }
 
-/* SKILLS AND PROJECTS */
+/* PROJECTS AND CONTACT LAYOUT */
+.projects-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* PROJECT CARDS */
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
 
@@ -170,35 +178,28 @@ section {
     line-height: 1.6;
 }
 
-/* LAST CONTACT SECTION - RIGHT SIDE */
-#contact {
-    min-height: 100vh;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 120px 8% 60px;
-}
-
+/* CONTACT RIGHT SIDE */
 .contact {
-    width: 350px;
-    padding: 30px;
     background: #112e42;
+    padding: 30px;
     border: 1px solid #00abf0;
     border-radius: 15px;
-    text-align: left;
     box-shadow: 0 0 20px rgba(0,171,240,.15);
 }
 
-.contact .heading {
-    text-align: left;
+.contact h2 {
     font-size: 32px;
     margin-bottom: 25px;
 }
 
+.contact h2 span {
+    color: #00abf0;
+}
+
 .contact p {
     margin: 20px 0;
-    font-size: 16px;
     color: #ddd;
+    font-size: 16px;
     line-height: 1.6;
 }
 
@@ -210,7 +211,7 @@ footer {
     color: #ddd;
 }
 
-/* MOBILE RESPONSIVE */
+/* RESPONSIVE DESIGN */
 @media(max-width: 768px) {
 
     header {
@@ -243,17 +244,16 @@ footer {
         height: 220px;
     }
 
-    #contact {
-        justify-content: center;
+    .projects-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
     }
 
     .contact {
         width: 100%;
-        max-width: 350px;
-    }
-
-    .contact .heading {
-        text-align: center;
     }
 }
 
@@ -272,9 +272,133 @@ footer {
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
     </nav>
 
 </header>
 
-<!-- HOME
+<!-- HOME SECTION -->
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h1>Hi, I'm Nitin Kumar</h1>
+
+        <h2>Web Developer</h2>
+
+        <p>
+            Welcome to my personal portfolio website.
+            I am passionate about technology and web development.
+            I enjoy learning HTML, CSS and JavaScript
+            and creating modern websites.
+        </p>
+
+        <a href="#about" class="btn">About Me</a>
+
+    </div>
+
+    <img
+        src="./WhatsApp%20Image%202026-08-09%20at%207.15.09%20PM.jpeg"
+        alt="Nitin Kumar"
+        class="profile-image"
+    >
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        My name is Nitin Kumar. I am interested in
+        technology and web development. I enjoy learning
+        new skills and creating creative websites.
+        My goal is to become a professional web developer.
+    </p>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Creating website structures using HTML.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing beautiful and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Learning interactive website development.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS AND CONTACT SECTION -->
+<section id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-layout">
+
+        <!-- LEFT SIDE PROJECTS -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>A personal website built with HTML and CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Calculator</h3>
+                <p>A beginner calculator project.</p>
+            </div>
+
+            <div class="card">
+                <h3>Website Design</h3>
+                <p>A responsive website design project.</p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE CONTACT -->
+        <div class="contact">
+
+            <h2>Contact <span>Me</span></h2>
+
+            <p><strong>Name:</strong> Nitin Kumar</p>
+
+            <p><strong>Email:</strong> your-email@example.com</p>
+
+            <p><strong>Location:</strong> Pakistan</p>
+
+            <a href="mailto:your-email@example.com" class="btn">
+                Send Email
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 Nitin Kumar | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
+```
